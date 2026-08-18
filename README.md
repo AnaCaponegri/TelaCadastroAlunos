@@ -1,18 +1,37 @@
-## Getting Started
+# Tela de Cadastro de Alunos — Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto de estudos desenvolvido em Java para praticar a criação de uma tela de cadastro de alunos e conceitos básicos de programação.
 
-## Folder Structure
+## 📌 O que o projeto faz
 
-The workspace contains two folders by default, where:
+O projeto apresenta uma tela para cadastro de informações de alunos.
+A aplicação foi desenvolvida como parte dos estudos em Java, com foco na criação de interfaces e manipulação de dados.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## 🛠️ Tecnologias usadas
+Java
+Visual Studio Code
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## 📋 Funcionalidades
+Cadastro de informações de alunos
+Preenchimento de dados através da interface
+Manipulação das informações cadastradas
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 📂 Estrutura do projeto
+Pasta/Arquivo	O que tem
+src	Código-fonte da aplicação
+lib	Dependências utilizadas pelo projeto
+bin	Arquivos compilados
+.vscode	Configurações do projeto no Visual Studio Code
 
-## Dependency Management
+## 📚 O que estou praticando
+Neste projeto estou praticando principalmente:
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Programação em Java
+Criação de interfaces
+Manipulação de dados
+Organização de código
+Estruturação de uma aplicação Java
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido durante meus estudos de Java, com o objetivo de praticar a criação de interfaces e o desenvolvimento de uma tela de cadastro.
