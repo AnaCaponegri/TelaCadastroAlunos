@@ -17,11 +17,13 @@ Preenchimento de dados através da interface
 Manipulação das informações cadastradas
 
 ## 📂 Estrutura do projeto
-Pasta/Arquivo	O que tem
-src	Código-fonte da aplicação
-lib	Dependências utilizadas pelo projeto
-bin	Arquivos compilados
-.vscode	Configurações do projeto no Visual Studio Code
+
+| Pasta/Arquivo | O que tem |
+|---|---|
+| `src` | Código-fonte da aplicação |
+| `lib` | Dependências utilizadas pelo projeto |
+| `bin` | Arquivos compilados |
+| `.vscode` | Configurações do projeto no Visual Studio Code |
 
 ## 📚 O que estou praticando
 Neste projeto estou praticando principalmente:
